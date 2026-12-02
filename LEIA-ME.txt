@@ -1,0 +1,27 @@
+APP ANDROID - NOSSO CRONOGRAMA
+================================
+Este e o projeto do app. Ele abre o site direto na tela de login:
+http://192.168.2.100/cronograma/login.php
+(para mudar o endereco: app/src/main/res/values/strings.xml)
+
+Para virar um arquivo .apk, escolha UM dos caminhos abaixo.
+
+CAMINHO 1 - GitHub (sem instalar nada no PC, gratis)
+ 1. Crie uma conta em github.com e um repositorio novo (pode ser privado).
+ 2. Envie para ele todo o conteudo desta pasta, INCLUINDO a pasta oculta .github
+    (se ela nao subir no "Upload files", clique em Add file > Create new file,
+    digite o nome  .github/workflows/apk.yml  e cole o conteudo do arquivo apk.yml).
+ 3. Va na aba "Actions", clique em "Gerar APK" e depois em "Run workflow".
+ 4. Espere uns 3 minutos. Quando ficar verde, abra a execucao e baixe
+    "cronograma-apk" no final da pagina. Dentro do zip esta o cronograma.apk.
+
+CAMINHO 2 - Android Studio
+ 1. Instale o Android Studio (developer.android.com/studio).
+ 2. File > Open e escolha esta pasta. Espere a sincronizacao terminar.
+ 3. Build > Build Bundle(s) / APK(s) > Build APK(s).
+ 4. O arquivo fica em app/build/outputs/apk/debug/app-debug.apk
+    (renomeie para cronograma.apk).
+
+DEPOIS: copie o cronograma.apk para  C:\xampp\htdocs\cronograma\app\
+A tela de login do site passa a mostrar o botao "Baixar o app para Android".
+No celular, ao instalar, o Android pode pedir para permitir "instalar apps desconhecidos".

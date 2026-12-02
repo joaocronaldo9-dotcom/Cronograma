@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Nosso Cronograma</string>
+    <!-- Endereço do site. Se o IP do PC mudar, e so trocar aqui e gerar o APK de novo. -->
+    <string name="server_url">http://192.168.2.100/cronograma/login.php</string>
+</resources>
